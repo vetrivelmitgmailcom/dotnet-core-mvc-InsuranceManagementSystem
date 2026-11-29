@@ -32,16 +32,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="AdminAuthenticationFilterAttribute.cs(globally).cs">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <LastGenOutput>AdminAuthenticationFilterAttribute.cs(globally).txt</LastGenOutput>
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>AdminAuthenticationFilterAttribute.cs(globally).txt</DependentUpon>
-    </None>
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\CommonUtility\CommonUtility.csproj" />
   </ItemGroup>
 
